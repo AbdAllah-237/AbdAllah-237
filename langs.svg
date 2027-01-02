@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="240" viewBox="0 0 590 240" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
+<defs>
+  <linearGradient id="grad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#A78BFA"/>
+  </linearGradient>
+  <linearGradient id="border" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#22D3EE" stop-opacity=".55"/>
+    <stop offset=".5" stop-color="#1F2A4D"/>
+    <stop offset="1" stop-color="#A78BFA" stop-opacity=".55"/>
+  </linearGradient>
+  <style>.fade{animation:fi .9s ease-out both}@keyframes fi{from{opacity:0}to{opacity:1}}</style>
+</defs>
+<rect x=".75" y=".75" width="588.5" height="238.5" rx="20" fill="#111833" stroke="url(#border)" stroke-width="1.5"/>
+<text x="32" y="42" font-size="18" font-weight="800" fill="#E6EDF7">Most Used Languages</text>
+<clipPath id="bar"><rect x="32" y="62" width="526" height="12" rx="6"/></clipPath>
+<rect x="32" y="62" width="526" height="12" rx="6" fill="#0E1530"/>
+<g clip-path="url(#bar)"><rect x="32.0" y="62" width="226.6" height="12" fill="#DA5B0B"/><rect x="258.6" y="62" width="221.3" height="12" fill="#3178c6"/><rect x="479.9" y="62" width="36.3" height="12" fill="#336790"/><rect x="516.3" y="62" width="19.5" height="12" fill="#f1e05a"/><rect x="535.8" y="62" width="11.7" height="12" fill="#3572A5"/><rect x="547.5" y="62" width="7.2" height="12" fill="#663399"/></g>
+<g class="fade" style="animation-delay:0.00s">
+  <circle cx="38" cy="107" r="6" fill="#DA5B0B"/>
+  <text x="52" y="112" font-size="14.5" font-weight="600" fill="#E6EDF7">Jupyter Notebook</text>
+  <text x="271" y="112" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="13" fill="#94A3B8" text-anchor="end">43.1%</text>
+</g><g class="fade" style="animation-delay:0.08s">
+  <circle cx="301" cy="107" r="6" fill="#3178c6"/>
+  <text x="315" y="112" font-size="14.5" font-weight="600" fill="#E6EDF7">TypeScript</text>
+  <text x="534" y="112" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="13" fill="#94A3B8" text-anchor="end">42.1%</text>
+</g><g class="fade" style="animation-delay:0.16s">
+  <circle cx="38" cy="143" r="6" fill="#336790"/>
+  <text x="52" y="148" font-size="14.5" font-weight="600" fill="#E6EDF7">PLpgSQL</text>
+  <text x="271" y="148" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="13" fill="#94A3B8" text-anchor="end">6.9%</text>
+</g><g class="fade" style="animation-delay:0.24s">
+  <circle cx="301" cy="143" r="6" fill="#f1e05a"/>
+  <text x="315" y="148" font-size="14.5" font-weight="600" fill="#E6EDF7">JavaScript</text>
+  <text x="534" y="148" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="13" fill="#94A3B8" text-anchor="end">3.7%</text>
+</g><g class="fade" style="animation-delay:0.32s">
+  <circle cx="38" cy="179" r="6" fill="#3572A5"/>
+  <text x="52" y="184" font-size="14.5" font-weight="600" fill="#E6EDF7">Python</text>
+  <text x="271" y="184" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="13" fill="#94A3B8" text-anchor="end">2.2%</text>
+</g><g class="fade" style="animation-delay:0.40s">
+  <circle cx="301" cy="179" r="6" fill="#663399"/>
+  <text x="315" y="184" font-size="14.5" font-weight="600" fill="#E6EDF7">CSS</text>
+  <text x="534" y="184" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="13" fill="#94A3B8" text-anchor="end">1.4%</text>
+</g>
+</svg>
